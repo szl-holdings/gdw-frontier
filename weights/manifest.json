@@ -641,6 +641,11 @@
       "sha256": "c1ed1aaef906f76a241e72a73926672bda95ce0bfd2d302081fab5328d8b7773"
     },
     {
+      "bytes": 1467,
+      "path": "tests/test_dependency_manifest_rebind.py",
+      "sha256": "9e4046e777eb8bebed093c70459a64aa7bacc5ea16b441e37473fcc62cf156bf"
+    },
+    {
       "bytes": 1726,
       "path": "tests/test_exemplar_store.py",
       "sha256": "884f71dfc745af1b858d2aa0d3e92660ab0cb79ba2ca29c6559a36709fedf0dd"
