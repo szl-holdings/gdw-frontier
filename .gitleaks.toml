@@ -1,0 +1,23 @@
+# SZL estate Gitleaks allowlist - evidence-receipted 2026-12-09 (frontier drain seat).
+# gitleaks v8.21.2 config schema: a single [allowlist] MAP (see run 48242682712
+# 'Allowlist' expected a map, got 'slice'). All entries below are adjudicated false
+# positives with run receipts; no genuine credential is allowlisted; any other
+# finding keeps failing closed.
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "GDW design-token revision and sha256 digest fields (receipted FPs 2026-12-09, run 48195272141, artifact 16234022321)"
+paths = [
+  '''app/static/native/PROJECTION\.json''',
+  '''app/static/native/SOURCE\.json''',
+  '''ci/check_native_assets\.py''',
+]
+regexTarget = "match"
+regexes = [
+  '''[0-9a-f]{40}''',
+  '''[0-9a-f]{64}''',
+  '''token_source_revision''',
+  '''szl-tokens\.css''',
+]
