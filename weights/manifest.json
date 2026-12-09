@@ -18,7 +18,7 @@
     {
       "bytes": 6167,
       "path": ".github/workflows/gdw-verify.yml",
-      "sha256": "7b2e091075e0184972fb81f12fb9bcb6b73311a19bf5174f942ee597d2d717b0"
+      "sha256": "306e8e3fd1416182e9f6a9950b3bf3eb450b38267232a99eaf2c0a8a60d0a0ee"
     },
     {
       "bytes": 1032,
@@ -28,7 +28,7 @@
     {
       "bytes": 2374,
       "path": ".github/workflows/native-frontend.yml",
-      "sha256": "ab10e8cb8d14ad62ddd46d261fe70dc576c144a40c6f2ce03920d7644e9d68a1"
+      "sha256": "3f589410d18001b6dd8f1fba916a2d6c7ce23105739a506ee4bac4df0351abf6"
     },
     {
       "bytes": 892,
