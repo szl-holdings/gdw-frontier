@@ -21,9 +21,24 @@
       "sha256": "7b2e091075e0184972fb81f12fb9bcb6b73311a19bf5174f942ee597d2d717b0"
     },
     {
+      "bytes": 1032,
+      "path": ".github/workflows/gitleaks.yml",
+      "sha256": "2003721b19becabb10c42d23ed8b25df6bf8aef8c0d8fcd134c6b916aca94dfe"
+    },
+    {
       "bytes": 2374,
       "path": ".github/workflows/native-frontend.yml",
       "sha256": "ab10e8cb8d14ad62ddd46d261fe70dc576c144a40c6f2ce03920d7644e9d68a1"
+    },
+    {
+      "bytes": 892,
+      "path": ".github/workflows/sbom.yml",
+      "sha256": "0cd47e51fb947e904153d85c3ae20ce51752c511f3ade0c73a1e8376e440a85e"
+    },
+    {
+      "bytes": 970,
+      "path": ".github/workflows/trivy.yml",
+      "sha256": "fcdc44bf37e628f276b97bc32e4ef386273e8632959d68d6322e8e3ec2e5b635"
     },
     {
       "bytes": 1163,
@@ -578,7 +593,7 @@
     {
       "bytes": 927,
       "path": "pyproject.toml",
-      "sha256": "9204fa7cf3d49a5ca0a301d55c8eab18797313e0ca95be2e31e26ff8ec764eb5"
+      "sha256": "592facbd22881ebe01aa7a13bce4387541ff65f70c93a9d39bec942e0cf8f294"
     },
     {
       "bytes": 1708,
