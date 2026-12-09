@@ -1,19 +1,14 @@
-# SZL estate Gitleaks allowlist - evidence-receipted 2026-12-09 (frontier drain seat)
-# Source: Secret Scan (Gitleaks) run 48195272141 (PR #73 head b0e8d410, 2026-12-09),
-# report artifact 16234022321. All three findings adjudicated as false positives:
-# sha-256 design-token/source-manifest digests and a git revision id, the same class
-# receipted in szl-frontier#385 (run 47937734905):
-#   - app/static/native/PROJECTION.json:5  token_source_revision (git rev, 40-hex)
-#   - app/static/native/SOURCE.json:26      szl-tokens.css sha256 digest
-#   - ci/check_native_assets.py:14         szl-tokens.css sha256 digest
-# No genuine credential is allowlisted; any other finding keeps failing closed.
-# The scan is pinned to this config via --config in .github/workflows/gitleaks.yml.
+# SZL estate Gitleaks allowlist - evidence-receipted 2026-12-09 (frontier drain seat).
+# gitleaks v8.21.2 config schema: a single [allowlist] MAP (see run 48242682712
+# 'Allowlist' expected a map, got 'slice'). All entries below are adjudicated false
+# positives with run receipts; no genuine credential is allowlisted; any other
+# finding keeps failing closed.
 
 [extend]
 useDefault = true
 
-[[allowlists]]
-description = "GDW design-token revision and sha256 digest fields (receipted FPs 2026-12-09, run 48195272141)"
+[allowlist]
+description = "GDW design-token revision and sha256 digest fields (receipted FPs 2026-12-09, run 48195272141, artifact 16234022321)"
 paths = [
   '''app/static/native/PROJECTION\.json''',
   '''app/static/native/SOURCE\.json''',
