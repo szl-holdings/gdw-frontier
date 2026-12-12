@@ -31,6 +31,11 @@
       "sha256": "3f589410d18001b6dd8f1fba916a2d6c7ce23105739a506ee4bac4df0351abf6"
     },
     {
+      "bytes": 6804,
+      "path": ".github/workflows/release-sign.yml",
+      "sha256": "219d4fa2bbe86a096e9b7faafcd363f7ccdbea1633fae237a5eaded940ec9065"
+    },
+    {
       "bytes": 892,
       "path": ".github/workflows/sbom.yml",
       "sha256": "0cd47e51fb947e904153d85c3ae20ce51752c511f3ade0c73a1e8376e440a85e"
