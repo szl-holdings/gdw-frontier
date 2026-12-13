@@ -21,6 +21,10 @@ The block above is the required Wave 34 disclosure and must remain verbatim.
 [Product](https://a-11-oy.com) · [Proof](https://a11oy.net) · [GitHub organization](https://github.com/szl-holdings)
 <!-- /szl:header -->
 
+## Scope and data boundary
+
+GDW Self-Defending Observability Core is a MODELED operational layer for the Governed Delta Workspace. GDW-X is a MODELED modular control-plane architecture for governed operational intelligence, and its modules are deterministic reference implementations. The excerpt does not state whether the repository is non-clinical, whether patient data or PHI are accepted, or whether inputs are synthetic-only; these properties are UNKNOWN.
+
 ## Wave 37: GDW-X modular control plane
 
 > GDW-X is a MODELED modular control-plane architecture for governed operational intelligence. It combines quant scoring, calibration, long-context incident memory, anomaly decoding, simulation, and policy-constrained execution. Inspired by NVIDIA Ising, Kimi K3, and runtime-governance research, it does not claim autonomous production safety or benchmark superiority beyond measured results and enforced controls.
@@ -290,6 +294,14 @@ Storage is not a substitute for fixing unbounded labels. See [docs/SCALING.md](d
 - [Loki release notes documenting Promtail removal](https://grafana.com/docs/loki/latest/release-notes/v3-7/)
 
 Estate on Hugging Face: models, datasets and Spaces are published under the [SZLHOLDINGS](https://huggingface.co/SZLHOLDINGS) org.
+
+## What this is NOT
+
+- It does not claim universal production-scale guarantees or frontier benchmark superiority beyond measured outputs and recorded validation artifacts.
+- It does not claim autonomous production safety or benchmark superiority beyond measured results and enforced controls.
+- Calibration outputs and simulated deltas are proposals, not authority to mutate production systems.
+- It is not proof that GDW-X is state of the art; the excerpt describes a stronger control-plane foundation.
+- Built-in decoder cases are contract fixtures, not external benchmark evidence.
 
 ## License
 
