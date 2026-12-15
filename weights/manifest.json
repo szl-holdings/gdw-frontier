@@ -36,6 +36,11 @@
       "sha256": "219d4fa2bbe86a096e9b7faafcd363f7ccdbea1633fae237a5eaded940ec9065"
     },
     {
+      "bytes": 2894,
+      "path": ".github/workflows/repo-hygiene.yml",
+      "sha256": "4ffee337791b30f3f79e61a7b15943bff417407d182da281fe5fe1a953b6e154"
+    },
+    {
       "bytes": 892,
       "path": ".github/workflows/sbom.yml",
       "sha256": "0cd47e51fb947e904153d85c3ae20ce51752c511f3ade0c73a1e8376e440a85e"
@@ -51,9 +56,9 @@
       "sha256": "e2dd45f8771b661b6a483316867ad6be91e7d78473dcf788685690d20d932e87"
     },
     {
-      "bytes": 18129,
+      "bytes": 19178,
       "path": "README.md",
-      "sha256": "1ee085ade39beaf96e3b0bbacbcac6a8e027e1e98b6c5cd125dc5fc6bb49a0d5"
+      "sha256": "103e55e545876180cc5b8243ec40cb4c162a65876e67e0b3718bd9ff382bce7d"
     },
     {
       "bytes": 112,
